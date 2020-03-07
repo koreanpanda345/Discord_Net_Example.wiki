@@ -20,7 +20,7 @@ using Discord;
 using Discord.Command;
 using Discord.WebSocket;
 ```
-Next, we are going to define 2 Variables.
+Next, we are going to define a Variables.
 ```
 private DiscordSocketClient client = new DiscordSocketClient(new DiscordSocketConfig{
   LogLevel = LogSeverity.Debug
