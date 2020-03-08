@@ -4,12 +4,12 @@ Just how it sounds it manages all commands. this will benefit your code, and suc
 So how does one make a command manager? well first thing we need to do is make a new file called Command manager. while we are at it, lets remake the entire bot. lets make the Program file do as little as it can to increase runtime.
 
 ### Why does making a file to do less affect runtime?
-The answer is vague, but is understanding. computers are similar to humans. computers are experts at multitasking, but just like humans when we are giving a lot of things to do at once, we have to increase amount of time we spend on one thing, computers do this as well. So, we will the principle of humans and do the only logical thing, which is ask someone else to help us with them. This is what makes runtime slightly faster, your asking other files to do stuff for you, allowing you to do other task. 
+The answer is vague, but is understanding. computers are similar to humans. computers are experts at multitasking, but just like humans when we are giving a lot of things to do at once, we have to increase amount of time we spend on one thing, computers do this as well. So, we will use the principle of humans and do the only logical thing, which is ask someone else to help us with them. This is what makes runtime slightly faster, you're asking others to do stuff for you, allowing you to do other task. 
 
 Anyways lets do the Program file. we are going to remove everything in the class, except for the main method. we can remove all the dependencies except the System on.
 
-Next lets make a new file. you call this whatever you want, preferable to be either Bot, or your bot name. I am going to refer to it as the Bot file.
-make sure to put public in front of the class keyword, we will need to access the is class later on.
+Next lets make a new file. you can call this whatever you want, preferable to be either Bot, or your bot name. I am going to refer to it as the Bot file.
+make sure to put public in front of the class keyword, we will need to access the class later on.
 next we are going to add our dependencies:
 ```
 using System.Threading.Task;
@@ -17,12 +17,12 @@ using Discord;
 using Discord.Commands;
 using Discord.Websocket;
 ```
-neat, let's make the two variables:
+neat, let's make two variables:
 ```
 private DiscordSocketClient client;
 private CommandService command;
 ```
-so already explain the DiscordSocketClient already, but let me explain the CommandService. CommandService will allow us to use the command manager, it also allows us to use the SocketCommandContext Macros later on in the commands.
+so I already explain the DiscordSocketClient, but let me explain the CommandService. CommandService will allow us to use the command manager, it also allows us to use the SocketCommandContext Macros later on in the commands.
 
 next we need to make the configs for them, lets make a constructor, remember that my class is called Bot, your constructor name is what the class name is.
 ```
@@ -130,7 +130,7 @@ in the CommandManager, inside the InitAsync method lets add the following.
 client.MessageReceived += Message_Event;
 command.Log += Log_Event;
 ```
-cool, we are almost done here, lets do the Log_event first;
+cool, we are almost done here, lets do the Log_Event first;
 ```
 Console.WriteLine($"{DateTime.Now} at {arg.Source}] - {arg.Message}");
 return Task.CompletedTask;
@@ -162,7 +162,7 @@ var Message = MessageParam as SocketUserMessage;
                 await Context.Channel.SendMessageAsync("", embed: embed.Build());
             }
 ```
-Neat we are done. lets make a command. first thing is first we need to make Core folder. Then a Command Folder.
+Neat we are done. lets make a command. first thing is first we need to make a Core folder. Then a Command Folder.
 
 alright lets make a new Class called Miscellaneous.
 neat lets add stuff we need:
