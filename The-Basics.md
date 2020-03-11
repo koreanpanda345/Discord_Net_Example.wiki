@@ -28,9 +28,6 @@ private DiscordSocketClient client = new DiscordSocketClient(new DiscordSocketCo
 ```
 DiscordSocketClient is the bot, aka the client. This will allows us to connect to the bot, and do things to it. DiscordSocketConfig is will allow us to customize things, usually its used for logs. LogLevel will set how descriptive we want it to be, we are going to set it to be Debug for now, so it will be really descriptive.
 
-What is Asynchronous?
-Well the best answer is that it forces the program to wait for a Task to end before continuing. Most programs default to synchronous which cause it to run all of it at once in a list. doesn't wait for something to finish.
-
 Next we are going to define the prefix and the token.
 ```
 private string prefix = "<YOUR_PREFIX>";
@@ -38,7 +35,12 @@ private string token = "<YOUR_TOKEN>";
 ```
 replace <YOUR_PREFIX> with the desired prefix you want to use. and replace <YOUR_TOKEN> with your bot token.
 
-Next We are going to make a method. we will call it MainAsync, and this will return async Task(it acts like void, but allows us to run it asynchronous). then we will link it to the Main Method. should look like this 
+Next We are going to make a method. we will call it MainAsync, and this will return async Task(it acts like void, but allows us to run it asynchronous). 
+
+What is Asynchronous?
+Well the best answer is that it forces the program to wait for a Task to end before continuing. Most programs default to synchronous which cause it to run all of it at once in a list. doesn't wait for something to finish.
+
+Next, we will link it to the Main Method. should look like this 
 
 ```
 static void Main(string[] args)
