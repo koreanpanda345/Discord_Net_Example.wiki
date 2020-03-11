@@ -106,4 +106,4 @@ await Task.Delay(-1);
 ```
 Make sure to add the `await Task.Delay(-1);` If you do not, then your program will run, then leave right away.
 
-Hey, all your done, now lets test it to make sure it works, in vs 2019 you will see a green arrow at the top next to your Project name, just click that, and let it start up. It might take a minute or two at first run, as it needs to load all the symbols it needs. then go to your server that the bot is in, and just run the command.
+Hey,your all done, now lets test it to make sure it works, in vs 2019 you will see a green arrow at the top next to your Project name, just click that, and let it start up. It might take a minute or two at first run, as it needs to load all the symbols it needs. then go to your server that the bot is in, and just run the command.
