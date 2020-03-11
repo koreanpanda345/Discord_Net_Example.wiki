@@ -83,7 +83,7 @@ await client.SetGameAsync($"{prefix}help", null, ActivityType.Watching);
 you maybe thinking why await? we don't need this. well await actually is needed for discord.net. it makes things to run asynchronously. 
 
 next lets do the fun part of Client_MessageReceived Event.
-Client_MessageReceived Event fires when a message is received, this is what we need to make a bot obivously. so lets make it as useful as we need it to be. but first like the Client_Ready Event we need it to be asynchronous, so lets do that, then why we are at it, lets change arg to be MessageParam to make senses. now lets start:
+Client_MessageReceived Event fires when a message is received, this is what we need to make a bot obivously. so lets make it as useful as we need it to be. but first like the Client_Ready Event we need it to be asynchronous, so lets do that, then while we are at it, lets change arg to be MessageParam to make senses. now lets start:
 ```
 var Message = MessageParam as SocketUserMessage;
 var Context = new CommandContext(client, Message);
