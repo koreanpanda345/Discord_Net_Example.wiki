@@ -94,7 +94,7 @@ if(Context.User.IsBot) return;
 Hey while we are at it lets add a hi command.
 just under the `if(Context.User.IsBot) return;` lets add:
 ```
-if(Context.Message.Content == ${prefix}")
+if(Context.Message.Content == $"{prefix}hello")
    await Context.Channel.SendMessageAsync("Hello");
 ```
 Thats it. now we are done with the events, lets go back to the MainAsync method and make the bot login.
