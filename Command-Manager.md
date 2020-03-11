@@ -90,7 +90,7 @@ next we are going to make two variables:
 private readonly DiscordSocketClient client;
 private readonly CommandService command;
 ```
-seems familiar right? well thats because it is, we are going to pass them form the Bot file to the CommandManger.
+seems familiar right? well thats because it is, we are going to pass them from the Bot file to the CommandManger.
 
 Next lets make the constructor.
 ```
@@ -104,6 +104,9 @@ neat next we are going to make the variables equal the actual parameters.
 this.client = client;
 this.command = command;
 ```
+
+## What are Actual Parameters?
+The answer is really simple, so simple it is more simple if we explain what formal parameters are. Formal Parameters is what your asking. kind of like formally asking someone if you can use their pencil or something. then we have Actual parameters. these are what your actually using. you can think of it like Formally asking, and Actually using for the different types of parameters.
 
 we are done, lets go back to the Bot File and pass these variables in.
 in the MainAsync method add:
